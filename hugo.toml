@@ -1,29 +1,19 @@
 baseURL = "https://valvali.net/"
-locale = "fr_FR"
-defaultContentLanguage = 'fr'
+defaultContentLanguage = "fr"
 title = "Vali"
 theme = "LoveIt"
-pagerSize     = 10
 enableGitInfo = true
 
+[pagination]
+  pagerSize = 10
+
 [params]
-  AuthorName = 'Vali'
-  DateForm = "2.1.2006"
   dateFormat = "02-01-2006"
-
-  # Subtitle for home
-  Subtitle = "Un gars sur Internet."
-
-  # Set disableReadOtherPosts to true in order to hide the links to other posts.
-  disableReadOtherPosts = false
-
-  # Enable sharing buttons, if you linke
-  enableSharingButtons = true
 
   # Metadata mostly used in document's head
   description = "Chez Vali"
   keywords = "vali, meme"
-  images = [""]
+  images = []
 
   [params.social]
     twitter = "Valvalidu57"
@@ -36,7 +26,6 @@ enableGitInfo = true
   [params.author]
     name = "Vali"
     link = "/about/about"
-    avatarURL = "/img/valiavatars.gif"
 
   [params.header.title]
     name = "Vali"
@@ -69,9 +58,9 @@ enableGitInfo = true
     type = "lunr"
 
 [taxonomies]
-    category = "blog"
-    tag      = "tags"
-    series   = "series"
+  category = "blog"
+  tag      = "tags"
+  series   = "series"
 
 [security]
   enableInlineShortcodes = true
@@ -87,30 +76,21 @@ enableGitInfo = true
 
 [languages]
   [languages.fr]
+    locale = "fr-FR"
     title = "Vali"
-    subtitle = ""
-    keywords = ""
     copyright = '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>'
-    readOtherPosts = "Read other posts"
 
-    [languages.fr.params.logo]
-      logoText = "Vali"
-      logoHomeLink = "/"
-    # or
-    #
-    # path = "/img/your-example-logo.svg"
-    # alt = "Your example logo alt text"
+[[menu.main]]
+  identifier = "about"
+  name       = "T ki ?"
+  url        = "/about/about"
 
-  # And you can even create generic menu
-  [[menu.main]]
-    identifier = "about"
-    name       = "T ki ?"
-    url        = "/about/about"
- [[menu.main]]
-    identifier = "posts"
-    name       = "Trucs"
-    url        = "/posts"
- [[menu.main]]
-    identifier = "freegames"
-    name       = "Jeux Gratuits"
-    url        = "/posts/freegames"
+[[menu.main]]
+  identifier = "posts"
+  name       = "Trucs"
+  url        = "/posts"
+
+[[menu.main]]
+  identifier = "freegames"
+  name       = "Jeux Gratuits"
+  url        = "/posts/freegames"

@@ -2,6 +2,7 @@
 public/
 resources/_gen/
 .hugo_build.lock
+assets/jsconfig.json
 
 # Dépendances (si vous utilisez des modules npm ou des thèmes particuliers)
 node_modules/
