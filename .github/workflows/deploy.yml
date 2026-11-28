@@ -17,12 +17,12 @@ jobs:
           submodules: true  # Indispensable si votre thème Hugo est un submodule Git
           fetch-depth: 0
 
-      # 2. Installe la bonne version de Hugo
-      - name: Installation de Hugo
+      # 2. Installe Hugo 0.170.1 (binaire unifié) et Dart Sass
+      - name: Installation de Hugo et Dart Sass
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
-          extended: true
+          hugo-version: '0.170.1'
+          dart-sass-version: '1.108.2'
 
       # 3. Génère le site (le dossier public/)
       - name: Build avec Hugo
@@ -30,7 +30,7 @@ jobs:
 
       # 4. Envoie le dossier public/ sur votre serveur via Rsync
       - name: Déploiement Rsync vers le VPS
-        uses: easingthemes/ssh-deploy@main
+        uses: easingthemes/ssh-deploy@v6.0.1
         env:
           SSH_PRIVATE_KEY: ${{ secrets.VPS_SSH_KEY }}
           ARGS: "-avz --delete"
